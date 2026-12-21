@@ -20,6 +20,15 @@ No PC. No cables to a computer. Just an OTG cable and Termux.
 
 <br>
 
+## 🔗 Related projects — pick your platform
+
+> **No PC? You're in the right place.** FlashKit is the **Termux version** — flash, sideload and rescue a second Android device from your rooted phone over OTG, no computer needed. Prefer a native app without Termux? Use **Super Flasher Advanced** below. Have a PC? Use **FlashKit Desktop**.
+
+More flashing tools by the same developer:
+
+- **[Super Flasher Advanced](https://github.com/shivrajtode/Super-Flasher-Advanced)** — native Android app, the **no-PC alternative**: flash, sideload and rescue a second device from your phone or tablet over USB OTG — Root, Shizuku and Non-root modes. [![Stars](https://img.shields.io/github/stars/shivrajtode/Super-Flasher-Advanced?style=flat-square)](https://github.com/shivrajtode/Super-Flasher-Advanced/stargazers)
+- **[FlashKit Desktop](https://github.com/shivrajtode/Flashkit-Desktop)** — the **PC version**: flash, sideload and rescue Android devices over USB from your Windows PC — one universal exe, no install. [![Stars](https://img.shields.io/github/stars/shivrajtode/Flashkit-Desktop?style=flat-square)](https://github.com/shivrajtode/Flashkit-Desktop/stargazers)
+
 ## ✨ What is FlashKit?
 
 FlashKit turns your rooted phone into a **pocket flashing station**. Plug a second device into it with an OTG cable and
@@ -258,13 +267,6 @@ That removes the `flashkit` / `start flashkit` commands, the Termux:Widget short
 > Flashing can **erase data or make a device unbootable**. Use files made for your exact device, charge both devices, back up what matters, and read each confirmation before you tap. FlashKit is provided as-is, **at your own risk**.
 
 <br>
-
-## 🔗 Related projects
-
-More flashing tools by the same developer:
-
-- **[Super Flasher Advanced](https://github.com/shivrajtode/Super-Flasher-Advanced)** — Native Android app to flash, sideload and rescue a second device over USB OTG — Root, Shizuku and Non-root modes, no PC needed. [![Stars](https://img.shields.io/github/stars/shivrajtode/Super-Flasher-Advanced?style=flat-square)](https://github.com/shivrajtode/Super-Flasher-Advanced/stargazers)
-- **[FlashKit Desktop](https://github.com/shivrajtode/Flashkit-Desktop)** — Flash, sideload and rescue Android devices over USB from your Windows PC — one universal exe, no install. [![Stars](https://img.shields.io/github/stars/shivrajtode/Flashkit-Desktop?style=flat-square)](https://github.com/shivrajtode/Flashkit-Desktop/stargazers)
 
 <div align="center">
 
