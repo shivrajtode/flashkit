@@ -259,6 +259,13 @@ That removes the `flashkit` / `start flashkit` commands, the Termux:Widget short
 
 <br>
 
+## 🔗 Related projects
+
+More flashing tools by the same developer:
+
+- **[Super Flasher Advanced](https://github.com/shivrajtode/Super-Flasher-Advanced)** — Native Android app to flash, sideload and rescue a second device over USB OTG — Root, Shizuku and Non-root modes, no PC needed. [![Stars](https://img.shields.io/github/stars/shivrajtode/Super-Flasher-Advanced?style=flat-square)](https://github.com/shivrajtode/Super-Flasher-Advanced/stargazers)
+- **[FlashKit Desktop](https://github.com/shivrajtode/Flashkit-Desktop)** — Flash, sideload and rescue Android devices over USB from your Windows PC — one universal exe, no install. [![Stars](https://img.shields.io/github/stars/shivrajtode/Flashkit-Desktop?style=flat-square)](https://github.com/shivrajtode/Flashkit-Desktop/stargazers)
+
 <div align="center">
 
 <a href="https://t.me/Shivraj_editx"><img src="https://t.me/i/userpic/320/Shivraj_editx.jpg" width="105" height="105" alt="@Shivraj_editx"></a>&nbsp;<a href="https://t.me/Shivraj_editx"><img src="assets/author-card.svg" alt="Made by @Shivraj_editx on Telegram" width="420" height="105"></a>
